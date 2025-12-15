@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Buat Topik Baru - SIGAP MEN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><div class="container"><a href="index.html" class="logo">SIGAP MEN</a></div></header>
+    <main>
+        <section class="container">
+            <div class="form-container">
+                <h2>Buat Topik Baru</h2>
+                <form id="topic-form">
+                    <div class="form-group">
+                        <label>Nama Pengguna (Anonim)</label>
+                        <input type="text" placeholder="Misal: Pejuang01" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Judul Topik</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Isi Konten</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Kategori</label>
+                        <select>
+                            <option>Diskusi Umum</option>
+                            <option>Cerita Sukses</option>
+                            <option>Stres Kerja</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Upload & Konfirmasi</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

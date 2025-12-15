@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGAP MEN - Sistem Penjagaan Mental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">SIGAP MEN</h1>
+            <nav>
+                <ul>
+                    <li><a href="#fitur">Fitur</a></li>
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                    <li><a href="#forum">Forum</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Jaga Kesehatan Mental Anda</h2>
+                <p>SIGAP MEN hadir untuk membantu Anda memahami dan membenahi kesehatan mental dengan dukungan profesional dan komunitas.</p>
+                <a href="#fitur" class="btn btn-primary">Lihat Semua Fitur</a>
+            </div>
+        </section>
+
+        <section class="emergency-call">
+            <div class="container">
+                <h2>Butuh Bantuan Segera?</h2>
+                <p>Jika Anda berada dalam situasi krisis, jangan ragu untuk menghubungi layanan darurat kami.</p>
+                <a href="#" class="btn btn-emergency" id="emergency-btn-home">PANGGILAN DARURAT (911 - Fiktif)</a>
+            </div>
+        </section>
+
+        <section id="fitur" class="features">
+            <div class="container">
+                <h2>Fitur Unggulan Kami</h2>
+                <div class="feature-grid">
+
+                    <div class="feature-card">
+                        <h3>1. Konseling Online</h3>
+                        <p>Bicarakan masalah Anda secara privat dengan psikolog dan konselor profesional kami melalui chat atau video call.</p>
+                        <a href="konseling.html" class="btn">Mulai Konseling</a>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>2. Self-Assessment</h3>
+                        <p>Ambil tes singkat untuk mengevaluasi tingkat stres, kecemasan, dan depresi Anda saat ini.</p>
+                        <a href="assessment.html" class="btn">Ambil Tes Sekarang</a>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>3. Panduan Self-Help</h3>
+                        <p>Akses ratusan artikel, video, dan panduan meditasi untuk membantu Anda mengelola emosi secara mandiri.</p>
+                        <a href="self-help.html" class="btn">Lihat Panduan</a>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>4. AI Chat Support</h3>
+                        <p>Dapatkan teman bicara virtual 24/7. AI kami dilatih untuk mendengarkan dan memberikan respons suportif.</p>
+                        <a href="ai-chat.html" class="btn">Mulai Chat dengan AI</a>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>5. Forum Komunitas</h3>
+                        <p>Bergabunglah dengan komunitas suportif kami. Berbagi cerita dan dapatkan dukungan dari orang lain.</p>
+                        <a href="forum.html" class="btn">Masuk ke Forum</a>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>6. Layanan Bantuan Profesional</h3>
+                        <p>Terhubung langsung dengan layanan bantuan profesional terdekat di kota Anda (saat ini fiktif).</p>
+                        <a href="darurat.html" class="btn">Lihat Direktori Bantuan</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="history-section" class="container" style="margin-top: 60px; margin-bottom: 60px; border-top: 2px solid #eee; padding-top: 40px;">
+            <h2>Jadwal & Riwayat Konseling</h2>
+            <p>Pantau jadwal sesi Anda dan tandai jika sudah selesai.</p>
+
+            <div class="history-container">
+                <div class="history-column">
+                    <h3 style="color: #007bff; margin-bottom: 15px;">📅 Jadwal Aktif</h3>
+                    <div id="active-schedule-list">
+                        <p class="empty-state">Belum ada jadwal aktif.</p>
+                    </div>
+                </div>
+
+                <div class="history-column">
+                    <h3 style="color: #28a745; margin-bottom: 15px;">✅ Riwayat Selesai</h3>
+                    <div id="finished-schedule-list">
+                        <p class="empty-state">Belum ada riwayat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 SIGAP MEN. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

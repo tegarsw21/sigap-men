@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Psikolog - SIGAP MEN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">SIGAP MEN</a>
+            <nav><ul><li><a href="konseling.html">Kembali</a></li></ul></nav>
+        </div>
+    </header>
+    <main>
+        <section class="container" style="padding: 40px 0;">
+            <div class="form-container" style="max-width: 800px;">
+                <div class="profile-header">
+                    <div style="width: 150px; height: 150px; background: #ddd; border-radius: 50%;"></div>
+                    <div>
+                        <h2>Dr. Anisa, M.Psi.</h2>
+                        <p class="specialty">Psikolog Klinis</p>
+                        <p>Spesialisasi: Depresi, Kecemasan, Trauma.</p>
+                    </div>
+                </div>
+                
+                <hr>
+                
+                <h3 class="mt-20">Pilih Jadwal Konsultasi</h3>
+                <p>Silakan pilih sesi yang tersedia:</p>
+                <div class="schedule-grid" id="jadwal-grid">
+                    <div class="schedule-item" onclick="selectSchedule(this)">Senin, 09:00</div>
+                    <div class="schedule-item" onclick="selectSchedule(this)">Senin, 13:00</div>
+                    <div class="schedule-item" onclick="selectSchedule(this)">Rabu, 10:00</div>
+                    <div class="schedule-item" onclick="selectSchedule(this)">Jumat, 15:00</div>
+                </div>
+
+                <div id="booking-form" style="display:none; margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+                    <h3>Konfirmasi Data (Registrasi)</h3>
+                    <form id="form-booking">
+                        <div class="form-group">
+                            <label>Nama Lengkap</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Keluhan Singkat</label>
+                            <textarea rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Konfirmasi & Buat Jadwal</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script>
+        function selectSchedule(el) {
+            // Hapus kelas selected dari yang lain
+            document.querySelectorAll('.schedule-item').forEach(item => item.classList.remove('selected'));
+            // Tambah ke yang diklik
+            el.classList.add('selected');
+            // Tampilkan form
+            document.getElementById('booking-form').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

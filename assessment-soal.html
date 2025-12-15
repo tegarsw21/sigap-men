@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Mengerjakan Tes - SIGAP MEN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><div class="container"><a href="index.html" class="logo">SIGAP MEN</a></div></header>
+    <main>
+        <section class="container" style="max-width: 800px; padding-top:40px;">
+            <h2>Tes Skala Kecemasan (GAD-7)</h2>
+            <div id="quiz-container">
+                <div class="question-card">
+                    <p><strong>1. Merasa gugup, cemas, atau gelisah?</strong></p>
+                    <button class="btn option-btn" onclick="nextQuestion()">Tidak pernah</button>
+                    <button class="btn option-btn" onclick="nextQuestion()">Beberapa hari</button>
+                    <button class="btn option-btn" onclick="nextQuestion()">Lebih dari separuh waktu</button>
+                </div>
+                <div class="question-card">
+                    <p><strong>2. Tidak mampu menghentikan atau mengendalikan kekhawatiran?</strong></p>
+                    <button class="btn option-btn" onclick="finishTest()">Tidak pernah</button>
+                    <button class="btn option-btn" onclick="finishTest()">Sering</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        function nextQuestion() { alert("Jawaban tersimpan. Lanjut ke soal berikutnya..."); }
+        function finishTest() { 
+            if(confirm("Selesai mengerjakan?")) {
+                window.location.href = "assessment-hasil.html"; 
+            }
+        }
+    </script>
+</body>
+</html>
